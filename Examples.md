@@ -22,7 +22,7 @@ Summary:
 Arguments of converting:
   IP versions: v4,v6
   Locales: en,ru,de,es,fr,ja,pt-BR,zh-CN
-  Locations filteC: no filter
+  Locations filter: no filter
   Max megabytes count per file: 64
   Max records per line: 100
   Values count per insert: no limit
@@ -158,6 +158,7 @@ Complete in 0m 7s
 C:\mm\bin>C:/mm/bin/converted/GeoLite2-Country-CSV_20210713/loader.bat
 Active code page: 65001
 mysql: [Warning] Using a password on the command line interface can be insecure.
+Done
 ```
 ![Screenshot_5](https://user-images.githubusercontent.com/8545291/125511175-9d1d0d47-1562-4a32-99ca-d23a1dfbfb59.png)
 ![Screenshot_3](https://user-images.githubusercontent.com/8545291/125510883-895dca1e-5e8a-49a1-801c-35d525656712.png)
