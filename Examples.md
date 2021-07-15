@@ -14,7 +14,7 @@ Requesting https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-C
 Extracted from headers: archive name 'GeoLite2-Country-CSV_20210713.zip' @ 2 027 318 bytes (1,93 mb)
 Downloading archive to 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713.zip'
 Resolved archive path 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713.zip' in 0m 3s @ 2 027 318 bytes (1,93 mb)
-Resolved scripts path 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713'
+Resolved scripts path 'C:\mm\bin\converted'
 Summary:
   Edition ID: GeoLite2-Country-CSV
   DBMS name: mysql
@@ -38,16 +38,16 @@ Sources from 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713.zip'
   'GeoLite2-Country-Blocks-IPv4.csv'
   'GeoLite2-Country-Blocks-IPv6.csv'
 Extracting archive
-Extracting 'GeoLite2-Country-Blocks-IPv4.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Blocks-IPv4.csv'
-Extracting 'GeoLite2-Country-Locations-es.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-es.csv'
-Extracting 'GeoLite2-Country-Locations-en.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-en.csv'
-Extracting 'GeoLite2-Country-Locations-de.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-de.csv'
-Extracting 'GeoLite2-Country-Locations-pt-BR.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-pt-BR.csv'
-Extracting 'GeoLite2-Country-Locations-fr.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-fr.csv'
-Extracting 'GeoLite2-Country-Locations-ru.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-ru.csv'
-Extracting 'GeoLite2-Country-Locations-zh-CN.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-zh-CN.csv'
-Extracting 'GeoLite2-Country-Locations-ja.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-ja.csv'
-Extracting 'GeoLite2-Country-Blocks-IPv6.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Blocks-IPv6.csv'
+Extracting 'GeoLite2-Country-Blocks-IPv4.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Blocks-IPv4.csv'
+Extracting 'GeoLite2-Country-Locations-es.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-es.csv'
+Extracting 'GeoLite2-Country-Locations-en.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-en.csv'
+Extracting 'GeoLite2-Country-Locations-de.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-de.csv'
+Extracting 'GeoLite2-Country-Locations-pt-BR.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-pt-BR.csv'
+Extracting 'GeoLite2-Country-Locations-fr.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-fr.csv'
+Extracting 'GeoLite2-Country-Locations-ru.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-ru.csv'
+Extracting 'GeoLite2-Country-Locations-zh-CN.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-zh-CN.csv'
+Extracting 'GeoLite2-Country-Locations-ja.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Locations-ja.csv'
+Extracting 'GeoLite2-Country-Blocks-IPv6.csv' -> 'C:\mm\bin\converted\GeoLite2-Country-Blocks-IPv6.csv'
 Extracted 10 entries in 0m 0s
 [     main] Started 'location converter'
 [     main] Started converting 'GeoLite2-Country-Locations-en.csv'
@@ -93,16 +93,16 @@ Extracted 10 entries in 0m 0s
 [ Thread-1] Finished 'ipv4 writer' in 0m 2s
 [-worker-1] Terminated writer from 'ipv4 converter'
 [-worker-1] Finished 'ipv4 converter' in 0m 2s
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Blocks-IPv4.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-es.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-en.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-de.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-pt-BR.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-fr.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-ru.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-zh-CN.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Locations-ja.csv'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\GeoLite2-Country-Blocks-IPv6.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Blocks-IPv4.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-es.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-en.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-de.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-pt-BR.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-fr.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-ru.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-zh-CN.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Locations-ja.csv'
+Deleted 'C:\mm\bin\converted\GeoLite2-Country-Blocks-IPv6.csv'
 Generating scripts
 'country_create' -> 'country_create.sql'
 'ipv4_create' -> 'ipv4_create.sql'
@@ -128,18 +128,18 @@ Archiving 'load_data.sql' @ 453 bytes (0,00 mb)
 Archiving 'loader.bat' @ 247 bytes (0,00 mb)
 Archiving 'loader.sh' @ 181 bytes (0,00 mb)
 Finished building 'maxmind-geoip2-csv2sql.zip' in 0m 1s @ 13 412 819 bytes (12,79 mb)
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\country_000.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\ipv4_000.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\ipv6_000.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\country_create.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\ipv4_create.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\ipv6_create.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\country_indexes.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\ipv4_indexes.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\ipv6_indexes.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\load_data.sql'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\loader.bat'
-Deleted 'C:\mm\bin\converted\GeoLite2-Country-CSV_20210713\loader.sh'
+Deleted 'C:\mm\bin\converted\country_000.sql'
+Deleted 'C:\mm\bin\converted\ipv4_000.sql'
+Deleted 'C:\mm\bin\converted\ipv6_000.sql'
+Deleted 'C:\mm\bin\converted\country_create.sql'
+Deleted 'C:\mm\bin\converted\ipv4_create.sql'
+Deleted 'C:\mm\bin\converted\ipv6_create.sql'
+Deleted 'C:\mm\bin\converted\country_indexes.sql'
+Deleted 'C:\mm\bin\converted\ipv4_indexes.sql'
+Deleted 'C:\mm\bin\converted\ipv6_indexes.sql'
+Deleted 'C:\mm\bin\converted\load_data.sql'
+Deleted 'C:\mm\bin\converted\loader.bat'
+Deleted 'C:\mm\bin\converted\loader.sh'
 Stats:
   country: 252
   country includes which unknown: 2
