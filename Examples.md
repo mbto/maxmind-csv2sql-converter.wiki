@@ -1,3 +1,5 @@
+Executable script for Unix `$ chmod +x maxmind-geoip2-csv2sql-converter`, Windows `maxmind-geoip2-csv2sql-converter.bat`
+***
 Convert GeoLite2-Country IP4, IP6 to Microsoft SQL Server 2019
 ```
 maxmind-geoip2-csv2sql-converter.bat -c GeoLite2-Country-CSV.mssql 2019.default.ini -k M8jFjv3vZWrOCaZN -i 4,6
@@ -381,3 +383,10 @@ Active code page: 65001
 mysql: [Warning] Using a password on the command line interface can be insecure.
 Done
 ```
+![Screenshot_2](https://user-images.githubusercontent.com/8545291/131262722-0d5c13a2-1b83-4393-b0f6-4c7d7e72209d.png)
+![Screenshot_1](https://user-images.githubusercontent.com/8545291/131262704-5f41b9b3-6e85-4a4c-97f2-123476167f39.png)
+![Screenshot_1](https://user-images.githubusercontent.com/8545291/131262763-0ad80a4f-1006-41f1-976c-d53d42bad818.png)
+![Screenshot_2](https://user-images.githubusercontent.com/8545291/131262801-f59b5e08-cc4e-4366-8959-294c34177944.png)
+![Screenshot_1 (2)](https://user-images.githubusercontent.com/8545291/131262970-30373f1f-e6ab-440e-85ed-9aed910de0c2.png)
+![Screenshot_3](https://user-images.githubusercontent.com/8545291/131262859-9ce4684f-078e-4f89-8d32-ac178227bc03.png)
+![Screenshot_1](https://user-images.githubusercontent.com/8545291/131262897-0b064dec-f41a-4e1a-973d-e5375d3a20d8.png)
