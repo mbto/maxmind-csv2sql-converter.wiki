@@ -1,5 +1,7 @@
 Executable script for Unix `$ chmod +x maxmind-geoip2-csv2sql-converter`, Windows `maxmind-geoip2-csv2sql-converter.bat`
 ***
+Generate a free license key in https://support.maxmind.com/account-faq/license-keys/how-do-i-generate-a-license-key/
+
 Convert GeoLite2-Country IP4, IP6 to Microsoft SQL Server 2019
 ```
 maxmind-geoip2-csv2sql-converter.bat -c GeoLite2-Country-CSV.mssql 2019.default.ini -k M8jFjv3vZWrOCaZN -i 4,6
