@@ -1,15 +1,16 @@
-Executable script for Unix `$ chmod +x maxmind-geoip2-csv2sql-converter`, Windows `maxmind-geoip2-csv2sql-converter.bat`
-***
-Generate a free license key in https://support.maxmind.com/account-faq/license-keys/how-do-i-generate-a-license-key/
+* Generate a free license key in https://support.maxmind.com/account-faq/license-keys/how-do-i-generate-a-license-key/
+* Copy/Paste .ini template `bin/GeoLite2-City-CSV.mysql.default.ini` with your profile name, example `bin/GeoLite2-City-CSV.mysql.Your Project Name.ini` or use default.
+* Open .ini template with Notepad and change [windows_loader] or [unix_loader] section (set MySQL host:port, user and password).
+* Executable script for Unix `$ chmod +x maxmind-geoip2-csv2sql-converter`, Windows `maxmind-geoip2-csv2sql-converter.bat`
 
 Convert GeoLite2-Country IP4, IP6 to Microsoft SQL Server 2019
 ```
-maxmind-geoip2-csv2sql-converter.bat -c GeoLite2-Country-CSV.mssql 2019.default.ini -k M8jFjv3vZWrOCaZN -i 4,6
+maxmind-geoip2-csv2sql-converter.bat -c "GeoLite2-Country-CSV.mssql 2019.default.ini" -k M8jFjv3vZWrOCaZN -i 4,6
 ```
 
 Convert GeoLite2-City IP4, IP6 to Microsoft SQL Server 2019
 ```
-maxmind-geoip2-csv2sql-converter.bat -c GeoLite2-City-CSV.mssql 2019.default.ini -k M8jFjv3vZWrOCaZN -i 4,6
+maxmind-geoip2-csv2sql-converter.bat -c "GeoLite2-City-CSV.mssql 2019.default.ini" -k M8jFjv3vZWrOCaZN -i 4,6
 ```
 
 Convert GeoLite2-Country IP4, IP6 to PostgreSQL
@@ -378,7 +379,9 @@ Stats:
 Complete in 0m 13s
 ```
 
-Importing schemas:
+* After converting, the scripts `bin/converted/loader.bat` and `bin/converted/loader.sh` will be available.
+* For unix: Execute `chmod +x loader.sh`
+* Execute `loader.bat` or `loader.sh` for importing schemas.
 ```
 C:\GeoLite2\mm\bin\converted>loader.bat
 Active code page: 65001
