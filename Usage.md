@@ -13,7 +13,7 @@ Usage: maxmind-geoip2-csv2sql-converter [options]
       Default: https://download.maxmind.com/app/geoip_download?edition_id=${.editionId}&license_key=${.args.licenseKey}&suffix=zip
     -od
       Output directory path
-      Default: S:\projects\GeoLite2\maxmind-geoip2-csv2sql-converter1.1\bin\converted
+      Default: C:\mm\bin\converted
     -oa
       Output archive name. Set empty "" for disable archiving
       Default: maxmind-geoip2-csv2sql.zip
