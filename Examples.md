@@ -1,4 +1,4 @@
-* Generate a free license key in https://support.maxmind.com/account-faq/license-keys/how-do-i-generate-a-license-key/
+* Generate a free license key in https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key
 * Copy/Paste .ini template `bin/GeoLite2-City-CSV.mysql.default.ini` with your profile name, example `bin/GeoLite2-City-CSV.mysql.Your Project Name.ini` or use default.
 * Open .ini template with Notepad and change [windows_loader] or [unix_loader] section (set MySQL host:port, user and password).
 * Executable script for Unix `$ chmod +x maxmind-geoip2-csv2sql-converter`, Windows `maxmind-geoip2-csv2sql-converter.bat`
