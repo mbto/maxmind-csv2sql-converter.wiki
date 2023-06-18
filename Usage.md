@@ -1,6 +1,6 @@
 ```
 C:\mm\bin>maxmind-geoip2-csv2sql-converter.bat
-MaxMind GeoIP2 csv2sql Converter v1.0
+MaxMind GeoIP2 csv2sql Converter v1.1
 https://github.com/mbto/maxmind-geoip2-csv2sql-converter
 Supported locales: en,ru,de,es,fr,ja,pt-BR,zh-CN, IP versions: v4,v6
 Country emoji: 251 (Default: 250 country + 1 for unresolved)
@@ -13,12 +13,12 @@ Usage: maxmind-geoip2-csv2sql-converter [options]
       Default: https://download.maxmind.com/app/geoip_download?edition_id=${.editionId}&license_key=${.args.licenseKey}&suffix=zip
     -od
       Output directory path
-      Default: C:\mm\bin\converted
+      Default: S:\projects\GeoLite2\maxmind-geoip2-csv2sql-converter1.1\bin\converted
     -oa
       Output archive name. Set empty "" for disable archiving
       Default: maxmind-geoip2-csv2sql.zip
     -k
-      License key for MaxMind API. Free at https://support.maxmind.com/account-faq/license-keys/how-do-i-generate-a-license-key/
+      License key for MaxMind API. Free at https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key
   * -c
       Config relative or absolute path: GeoLite2-Country-CSV.mysql.default.ini or GeoLite2-City-CSV.mysql.default.ini
       or your custom formatted [Edition ID].[DBMS name].[Profile name].ini
@@ -31,10 +31,16 @@ Usage: maxmind-geoip2-csv2sql-converter [options]
     -LV
       Filter values from location files by group name with regex:
       Example - for both GeoLite2-Country-CSV and GeoLite2-City-CSV editions:
-      -LVcontinent_code=EU,NA,OC -LVcountry_iso_code=AU,NZ,GB,IE,US,CA,CY
+      -LVgeoname_id=.*777.* -LVlocale_code=en,ru,de,es,fr
+      -LVcontinent_code=EU,NA,OC -LVcontinent_name=Europe|Africa,Asia
+      -LVcountry_iso_code=AU,NZ,GB,IE,US,CA,CY
       -LVcountry_name=Austr.*,Zealand$,^United,Ireland,Canada|Cyprus
+      -LVis_in_european_union=0|1
       At GeoLite2-City-CSV edition available filter by city_name and other group names:
+      -LVsubdivision_1_iso_code=WO|JD|NU|GE|A.* -LVsubdivision_1_name=.*O.*
+      -LVsubdivision_2_iso_code=.* -LVsubdivision_2_name=.*A.*
       -LVcity_name=Newport,^Clinton$|^Richmond$,"Mandria, Paphos",^Salem
+      -LVmetro_code=.* -LVtime_zone=.*/.*E.*
       Syntax: -LVkey=value
       Default: {}
     -mm
