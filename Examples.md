@@ -3,6 +3,11 @@
 * Open .ini template with Notepad and change [windows_loader] or [unix_loader] section (set MySQL host:port, user and password).
 * Executable script for Unix `$ chmod +x maxmind-geoip2-csv2sql-converter`, Windows `maxmind-geoip2-csv2sql-converter.bat`
 
+Set JAVA_HOME environment, if empty, example:
+```
+set JAVA_HOME=C:\Program Files\Java\jdk-11.0.11\
+```
+
 Convert GeoLite2-Country IP4, IP6 to Microsoft SQL Server 2019
 ```
 maxmind-geoip2-csv2sql-converter.bat -c "GeoLite2-Country-CSV.mssql 2019.default.ini" -k M8jFjv3vZWrOCaZN -i 4,6
