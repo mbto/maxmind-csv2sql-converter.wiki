@@ -1,2 +1,2 @@
-* [Examples](https://github.com/mbto/maxmind-geoip2-csv2sql-converter/wiki/Examples)
-* [Usage](https://github.com/mbto/maxmind-geoip2-csv2sql-converter/wiki/Usage)
+* Free license key: https://support.maxmind.com/knowledge-base/articles/generate-a-maxmind-license-key
+* GeoLite2-City, GeoLite2-Country, GeoLite2-ASN mirrors: https://github.com/Skiddle-ID/geoip2-mirror/releases
